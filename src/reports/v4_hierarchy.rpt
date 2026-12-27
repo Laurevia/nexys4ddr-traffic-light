@@ -1,0 +1,61 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Wed Dec 23 15:35:32 2026
+| Host         : [omitted]
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file v4_hierarchy.rpt
+| Design       : traffic_city_top
+| Device       : 7a100tcsg324-1
+| Design State : Synthesized
+-----------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------------+-----------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+|        Instance       |            Module           | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++-----------------------+-----------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+| traffic_city_top      |                       (top) |       7406 |       7399 |       0 |    7 | 2887 |     52 |      0 |            7 |
+|   (traffic_city_top)  |                       (top) |         46 |         46 |       0 |    0 |   27 |      0 |      0 |            0 |
+|   controller          |          traffic_controller |        306 |        306 |       0 |    0 |   83 |      0 |      0 |            0 |
+|   digits              |                 plus_digits |         14 |         14 |       0 |    0 |   18 |      0 |      0 |            0 |
+|   display_panel       |                panel_inputs |         23 |         23 |       0 |    0 |   47 |      0 |      0 |            0 |
+|   effects             |                  atmosphere |         77 |         77 |       0 |    0 |   34 |      0 |      0 |            0 |
+|   extra_panel         |              panel_inputs_0 |         24 |         24 |       0 |    0 |   47 |      0 |      0 |            0 |
+|   network             |           traffic_city_core |       3649 |       3642 |       0 |    7 | 1748 |      0 |      0 |            0 |
+|     (network)         |           traffic_city_core |         20 |         20 |       0 |    0 |   20 |      0 |      0 |            0 |
+|     accel             |                  city_accel |        156 |        156 |       0 |    0 |  130 |      0 |      0 |            0 |
+|     audio             |                  city_audio |        673 |        673 |       0 |    0 |  332 |      0 |      0 |            0 |
+|       (audio)         |                  city_audio |         70 |         70 |       0 |    0 |   78 |      0 |      0 |            0 |
+|       detect          |                  city_sound |        603 |        603 |       0 |    0 |  254 |      0 |      0 |            0 |
+|     controller        |             city_controller |       2800 |       2793 |       0 |    7 | 1266 |      0 |      0 |            0 |
+|       (controller)    |             city_controller |        451 |        451 |       0 |    0 |  456 |      0 |      0 |            0 |
+|       predictor       |                city_predict |       1092 |       1085 |       0 |    7 |  232 |      0 |      0 |            0 |
+|       traffic         |            city_vehicle_sim |       1258 |       1258 |       0 |    0 |  578 |      0 |      0 |            0 |
+|         (traffic)     |            city_vehicle_sim |         27 |         27 |       0 |    0 |   50 |      0 |      0 |            0 |
+|         roads[0].road |                   city_lane |        291 |        291 |       0 |    0 |  120 |      0 |      0 |            0 |
+|         roads[1].road |                 city_lane_4 |        318 |        318 |       0 |    0 |  120 |      0 |      0 |            0 |
+|         roads[2].road |   city_lane__parameterized0 |        114 |        114 |       0 |    0 |   48 |      0 |      0 |            0 |
+|         roads[3].road | city_lane__parameterized0_5 |         98 |         98 |       0 |    0 |   48 |      0 |      0 |            0 |
+|         roads[4].road | city_lane__parameterized0_6 |        154 |        154 |       0 |    0 |   48 |      0 |      0 |            0 |
+|         roads[5].road | city_lane__parameterized0_7 |         86 |         86 |       0 |    0 |   48 |      0 |      0 |            0 |
+|         roads[6].road | city_lane__parameterized0_8 |         83 |         83 |       0 |    0 |   48 |      0 |      0 |            0 |
+|         roads[7].road | city_lane__parameterized0_9 |         92 |         92 |       0 |    0 |   48 |      0 |      0 |            0 |
+|   panel               |              panel_inputs_1 |         48 |         48 |       0 |    0 |   80 |      0 |      0 |            0 |
+|   scene               |                  city_scene |        613 |        613 |       0 |    0 |  690 |     52 |      0 |            7 |
+|     (scene)           |                  city_scene |        291 |        291 |       0 |    0 |  486 |     48 |      0 |            0 |
+|     labels            |                    hud_text |        142 |        142 |       0 |    0 |  185 |      4 |      0 |            0 |
+|     sprites           |                 traffic_art |        180 |        180 |       0 |    0 |   19 |      0 |      0 |            7 |
+|       (sprites)       |                 traffic_art |        179 |        179 |       0 |    0 |   19 |      0 |      0 |            7 |
+|       cross_lane      |                 road_sample |          1 |          1 |       0 |    0 |    0 |      0 |      0 |            0 |
+|       main_lane       |               road_sample_3 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |            0 |
+|   select_mode         |                 mode_toggle |         54 |         54 |       0 |    0 |    5 |      0 |      0 |            0 |
+|   style_panel         |              panel_inputs_2 |         23 |         23 |       0 |    0 |   55 |      0 |      0 |            0 |
+|   video               |                 vga_640x480 |       2546 |       2546 |       0 |    0 |   53 |      0 |      0 |            0 |
++-----------------------+-----------------------------+------------+------------+---------+------+------+--------+--------+--------------+

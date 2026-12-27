@@ -1,0 +1,26 @@
+BOARD_XDC_PASS 75
+PLUS_AUTO_WALK_STOP_PASS
+PLUS_MANUAL_SETUP_PASS
+PLUS_FLOW_INPUT_PASS
+PLUS_WALK_HANDOFF_PASS
+TRAFFIC_PLUS_SIM_PASS
+tests/legacy.v:6: $finish called at 278080000 (1ps)
+NETWORK_PASS admitted=        178 exited=  117 splits=          7..         19
+TRAFFIC_CITY_CONTROLLER_PASS
+traffic_city_sim.v:86: $finish called at 87950000 (1ps)
+DEMO frames walk=480 ambulance=720 data=540 heat=420
+CITY_DIGITS_OFF_PASS
+TOP_PANEL_PASS
+tests/panel.v:146: $finish called at 1356801000 (1ps)
+VGA_SYNC_PASS 2 frames, 640x480, 800x525 total
+tests/video.v:24: $finish called at 1680008000 (1ps)
+STRESS_PASS frames=      40000 arrivals=       1244 exits= 1167
+tests/stretch.v:53: $finish called at 320016000 (1ps)
+SIREN_WAV_PASS samples=      42525 events=          1
+wav.v:23: $finish called at 255156000 (1ps)
+ADXL362_SPI_PASS
+tests/sensors.v:86: $finish called at 89686000 (1ps)
+PDM clap count=          1
+PDM_AUDIO_PASS
+tests/sensors.v:49: $finish called at 101376007000 (1ps)
+ALL_TESTS_PASS

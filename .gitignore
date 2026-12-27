@@ -1,0 +1,20 @@
+# Local Vivado output
+.Xil/
+*.jou
+*.str
+*.wdb
+*.cache/
+*.sim/
+*.runs/
+*.hw/
+*.gen/
+*.ip_user_files/*
+!*.ip_user_files/README.txt
+*.xpr.bak
+*.log
+!src/reports/*.log
+/rebuilt/
+__pycache__/
+*.pyc
+/Video/
+.env

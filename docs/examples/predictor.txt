@@ -1,0 +1,2 @@
+MAP eq=26 nq=21 inE=4 inN=8 de=74 dn=53 costs=2845,1970,1421,1214,1349 best=16,10 passed=44
+trace.v:36: $finish called at 8654000 (1ps)

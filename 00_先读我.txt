@@ -1,0 +1,26 @@
+﻿智能交通信号控制系统 V4   ·   Nexys 4 DDR 教学留存包
+
+01  双击 00_Start.html，离线阅读手册、查看源码、观看仿真演示和查阅引脚。
+    仿真演示文件位于 src/preview/城市交通演示.gif。
+
+02  完整解压到可写的短英文目录，例如 D:/FPGA/TrafficCity_V4/。
+    建议用 Vivado 2019.2（含 Artix-7 支持）打开 Vivado/traffic_city_v4.xpr。
+    器件 xc7a100tcsg324-1，设计顶层 traffic_city_top，仿真顶层 traffic_city_sim。
+    不要只复制 XPR。保持 src 和其他目录相对位置。
+
+03  直接上板无需编译。仅用于 Nexys 4 DDR。
+    拨码全下，接好板载 USB 编程口、VGA 与电源，显示器选 VGA。
+    Open Hardware Manager → Open Target → Auto Connect。
+    右击 xc7a100t → Program Device，Debug probes file 留空。
+    唯一发布位流   BIT/traffic_city_v4.bit
+    点击 Program，完成后轻按 CPU RESET。不要误按 PROG。
+    显示单路口，东西绿灯、南北红灯，数码管起始为 20 / 25。按上键后 LD6 亮，数码管和小数点全灭，再按上键恢复。
+    JTAG 临时下载，断电后需重新下载。本包不写 Flash。
+
+04  无板实验可在 Vivado 中运行 Run Behavioral Simulation。
+    控制台通过标志为 TRAFFIC_CITY_CONTROLLER_PASS，passed 应为 1。
+    要重建工程或生成新的位流，请先备份，按手册中的说明使用 Tcl 脚本。
+
+05  首次使用前可用 Verify.ps1 或 sha256sum --quiet -c SHA256SUMS.txt 校验。
+    发布位流 SHA-256
+    2e7c4988aaf279eb249693006fea3e761a2d255476b432aa5b7ddf443b524f0e

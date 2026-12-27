@@ -1,0 +1,9 @@
+* -text
+*.bit binary
+*.png binary
+*.gif binary
+*.wav binary
+*.mp4 binary
+*.mem linguist-generated=true
+*.rpt linguist-generated=true
+00_Start.html linguist-generated=true
